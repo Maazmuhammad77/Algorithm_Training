@@ -1,21 +1,23 @@
 # Algorithm_Training
 
 # Role
-1 Owner
+# 1 Owner
 - Owner of the organization.
 - Acts as the CEO of the organization.
 - Has all permissions and full authority.
 - Can create, update and delete organizational resources.
 - Can create and manage Admins and Managers.
 - Can delete the entire organization.
-2 Admin
+
+# 2 Admin
 - Senior developers of the organization.
 - Have almost all permissions across the organization.
 - Can manage projects, teams, trainees and Managers.
 - Can manage organizational resources.
 - Cannot delete the organization.
 - Cannot delete the Owner.
-3 Manager
+
+# 3 Manager
 - Responsible for managing trainees.
 - Can create, update and delete projects.
 - Can assign projects to teams.
