@@ -59,7 +59,7 @@
 | Day | Development Tasks | Expected Deliverable |
 | :---: | :--- | :--- |
 | **1** | Finalize requirements and business rules. Design ERD and database schema. Initialize Express.js, PostgreSQL, Sequelize, and React. Configure GitHub repository and development environment. | Project foundation |
-| **2** | Create `Organization`, `User`, and `Invitation` models. Implement invitation creation, email-based registration, invitation token validation, JWT login, and bcrypt password hashing. Develop Login and Registration UI. | Private registration and authentication |
+| **2** | Create `User`, and `Invitation` models. Implement invitation creation, email-based registration, invitation token validation, JWT login, and bcrypt password hashing. Develop Login and Registration UI. | Private registration and authentication |
 | **3** | Implement RBAC for `Owner`, `Admin`, `Manager`, `Team Lead`, and `Trainee`. Define role permissions. Develop user management APIs and frontend. Test unauthorized access. | User management and RBAC |
 | **4** | Create `Team` and `Team Membership` models. Implement team creation, updating, deletion, trainee assignment, and membership validation. Develop Team Management UI. | Team management |
 | **5** | Implement Team Lead assignment and replacement rules. Define team membership changes and task ownership behavior. Test team permissions and workflows. | Complete team management |
