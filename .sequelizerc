@@ -1,0 +1,10 @@
+// sequelize-cli loads this file with CommonJS require, so keep it CJS even
+// though the application itself runs as ESM ("type": "module").
+const path = require('path');
+
+module.exports = {
+  config: path.resolve('src', 'config', 'database.cjs'),
+  'models-path': path.resolve('src', 'models'),
+  'migrations-path': path.resolve('migrations'),
+  'seeders-path': path.resolve('seeders'),
+};
