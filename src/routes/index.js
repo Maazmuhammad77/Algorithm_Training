@@ -1,14 +1,16 @@
 import { Router } from 'express';
 import healthRoutes from './health.routes.js';
+import authRoutes from './auth.routes.js';
+import invitationRoutes from './invitation.routes.js';
 
 const router = Router();
 
 router.use('/health', healthRoutes);
+router.use('/auth', authRoutes);
+router.use('/invitations', invitationRoutes);
 
 // Future modules:
-// router.use('/auth', authRoutes);
 // router.use('/users', userRoutes);
-// router.use('/invitations', invitationRoutes);
 // router.use('/projects', projectRoutes);
 // router.use('/tasks', taskRoutes);
 // ...

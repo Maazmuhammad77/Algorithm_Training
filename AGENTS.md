@@ -108,3 +108,51 @@ After every implementation:
 - Report any business rule that was not fully implemented.
 
 Never claim that an implementation follows all business rules without verifying it.
+
+
+## Project Context
+
+This project manages one organization's algorithm training program.
+
+## Technology Stack
+
+- Frontend: React
+- Backend: Node.js + Express.js
+- Database: Neon PostgreSQL
+- ORM: Sequelize
+- Authentication: JWT
+- Password hashing: bcrypt
+- Frontend hosting: Cloudflare
+- Backend hosting: Vercel
+
+## Documentation
+
+Before implementing a feature, read the relevant documentation:
+
+- `docs/project-overview.md`: Understand the overall project.
+- `docs/business-rules.md`: Understand application behavior and permissions.
+- `docs/database-design.md`: Understand database models and relationships.
+
+These documents are the source of truth. Never invent or change business rules.
+
+## Development Rules
+
+1. Inspect the existing code before making changes.
+2. Read only the documentation relevant to the current task.
+3. Follow the existing project architecture and coding style.
+4. Never create or modify database models without checking the database design.
+5. Always enforce permissions on the backend, not just the frontend.
+6. Do not implement unrelated features.
+7. Explain your implementation plan before making significant changes.
+8. Test the implemented functionality before finishing.
+9. If a business rule is unclear or conflicting, ask me before implementing it.
+10. Do not repeat entire documentation files in your responses.
+
+## Token Efficiency
+
+- Do not read all documentation files for every task.
+- Read only the specific sections needed.
+- Avoid repeatedly explaining information already available in the project.
+- Keep responses concise and focused.
+- Do not generate unnecessary files or code.
+- Work on one feature at a time.
